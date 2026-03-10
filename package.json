@@ -1,0 +1,14 @@
+{
+  "name": "b2b-lead-gen-pipeline",
+  "version": "1.0.0",
+  "description": "Combine contact scraping, lead enrichment, and tech stack detection for B2B prospecting",
+  "main": "src/pipeline.js",
+  "scripts": {
+    "start": "node src/pipeline.js"
+  },
+  "dependencies": {
+    "apify-client": "^2.9.0"
+  },
+  "author": "Jesse Eldridge <dev@junipr.io>",
+  "license": "MIT"
+}
