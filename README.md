@@ -31,3 +31,5 @@ See `src/pipeline.js` for the full integration example.
 ## License
 
 MIT
+
+Built with [Apify](https://apify.com) and the [Apify SDK](https://docs.apify.com/sdk/js/).
